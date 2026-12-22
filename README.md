@@ -1,5 +1,3 @@
-### 👋 我是侯潇然
-
 - 🌈 写 Java 和 AI 小工具，最近在做智能体和知识库。
 - 🏡 个人主页：[github.com/2871273484](https://github.com/2871273484)
 - 🎉 开源作品：[Positive-ai-agent](https://github.com/2871273484/Positive-ai-agent)、[rag-knowledge-base](https://github.com/2871273484/rag-knowledge-base)、[AlAssistant](https://github.com/2871273484/xinyoulingxi)、[Positive-ai-code](https://github.com/2871273484/Positive-ai-code)
