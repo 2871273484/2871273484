@@ -1,14 +1,9 @@
 - 🌈 写 Java 和 AI 小工具，最近在做智能体和知识库。
 - 🏡 个人主页：[github.com/2871273484](https://github.com/2871273484)
 - 🎉 开源作品：[Positive-ai-agent](https://github.com/2871273484/Positive-ai-agent)、[rag-knowledge-base](https://github.com/2871273484/rag-knowledge-base)、[AlAssistant](https://github.com/2871273484/xinyoulingxi)、[Positive-ai-code](https://github.com/2871273484/Positive-ai-code)
-- 具备 Python 与 Java 双栈 AI 应用工程化能力，负责基于 Python 与 LangGraph 的企业级 RAG 知识
-库系统核心模块设计与实现，覆盖文档解析、混合检索、Agentic RAG 编排与评测闭环，同时独立开
-发过基于 LangGraph4j 的 AI 代码生成平台
-- 熟练掌握 AI 辅助编程工作流，日常使用 Cursor 与 Claude Code 完成需求拆解、代码生成、测试编
-写与交叉 review，开发效率提升约 40-50%，核心架构决策和技术选型由人把关
-- 深入研究过主流 AI Coding Agent 源码架构，通读 Claude Code 核心实现，理解上下文构建、记忆
-管理、工具调用编排、权限沙箱等设计，能结合其设计思路优化日常 Prompt、上下文组织与工具编
-排实践
+- 具备 Python 与 Java 双栈 AI 应用工程化能力，负责基于 Python 与 LangGraph 的企业级 RAG 知识库系统核心模块设计与实现，覆盖文档解析、混合检索、Agentic RAG 编排与评测闭环，同时独立开发过基于 LangGraph4j 的 AI 代码生成平台
+- 熟练掌握 AI 辅助编程工作流，日常使用 Cursor 与 Claude Code 完成需求拆解、代码生成、测试编写与交叉 review，开发效率提升约 40-50%，核心架构决策和技术选型由人把关
+- 深入研究过主流 AI Coding Agent 源码架构，通读 Claude Code 核心实现，理解上下文构建、记忆管理、工具调用编排、权限沙箱等设计，能结合其设计思路优化日常 Prompt、上下文组织与工具编排实践
 - 📫 联系我：直接在 GitHub 找我就行。
 
 ---
