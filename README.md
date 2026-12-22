@@ -36,7 +36,7 @@
   <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
   <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-  <img src="https://skills.syvixor.com/api/icons?i=langchain" width="48" height="48" alt="LangChain" />
+  <img src="https://skillicons.dev/icons?i=langchain" width="48" height="48" alt="LangChain" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/light/langgraph-color.png" width="48" height="48" alt="LangGraph" />
   <img src="https://cdn.jsdelivr.net/gh/langchain4j/langchain4j@main/docs/static/img/langchain4j-logo-256.png" width="48" height="48" alt="LangChain4j" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/light/langgraph-color.png" width="48" height="48" alt="LangGraph4j" />
