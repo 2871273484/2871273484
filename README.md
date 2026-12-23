@@ -4,8 +4,7 @@
   - [Positive-ai-agent](https://github.com/2871273484/Positive-ai-agent)：基于 Spring Boot 3 与 Spring AI 的多智能体平台。提供陪伴、健康、法律、编程等对话助手，以及可调用搜索、图片、PDF 等工具的 ReAct 超级智能体；包含用户体系、对话记忆与 Token 用量统计。
   - [Positive-ai-code](https://github.com/2871273484/Positive-ai-code)：AI 零代码应用生成平台。LangChain4j 负责模型与工具调用，LangGraph4j 编排素材收集、需求润色、模式选择、代码生成与项目组装；支持 HTML、多文件、Vue 三种产物，并提供流式预览、一键部署与案例广场。
   - [rag-knowledge-base](https://github.com/2871273484/rag-knowledge-base)：面向企业内部文档的 RAG 知识库。后端 FastAPI + LangGraph，覆盖文档解析、Celery 异步入库、混合检索、Agentic 检索、Rerank、引用校验、离线评测与 MCP 接入；前端 React，权限按 JWT 与标签隔离。
-  - [xinyoulingxi](https://github.com/2871273484/xinyoulingxi)：伙伴匹配与组队系统。支持标签检索、相似度匹配，以及公开 / 加密队伍的创建、加入与解散。
-  - [usercenter](https://github.com/2871273484/usercenter)：用户中心。提供注册登录、资料维护与管理员用户管理；登录态与用户详情缓存基于 Redis。
+  - [sop-rag-knowledge](https://github.com/2871273484/sop-rag-knowledge)：面向工厂 SOP 标准作业文件的智能问答系统。后端 Spring Boot 3 与 Spring AI，覆盖 Word / PDF 解析、父子切块、BGE-M3 稠密稀疏双向量混合检索、RRF 与 Reranker 精排、FAQ 前置、检索-评估-改写闭环、引用溯源与 SSE 流式输出；前端 Vue 3，向量与业务数据落在 PostgreSQL + PGVector。
 - 🛠️ 工程实践：前后端分离交付，关注鉴权、缓存、异步任务、流式输出与链路可观测。
 - 📫 联系：[GitHub](https://github.com/2871273484)
 
