@@ -1,14 +1,13 @@
-- 🌈 写 Java 和 AI 小工具，最近在做智能体和知识库。
-- 🏡 个人主页：[github.com/2871273484](https://github.com/2871273484)
-- 🎉 开源作品：[Positive-ai-agent](https://github.com/2871273484/Positive-ai-agent)、[rag-knowledge-base](https://github.com/2871273484/rag-knowledge-base)、[AlAssistant](https://github.com/2871273484/xinyoulingxi)、[Positive-ai-code](https://github.com/2871273484/Positive-ai-code)
-- 具备 Python 与 Java 双栈 AI 应用工程化能力，负责基于 Python 与 LangGraph 的企业级 RAG 知识库系统核心模块设计与实现，覆盖文档解析、混合检索、Agentic RAG 编排与评测闭环，同时独立开发过基于 LangGraph4j 的 AI 代码生成平台
-- 熟练掌握 AI 辅助编程工作流，日常使用 Cursor 与 Claude Code 完成需求拆解、代码生成、测试编写与交叉 review，开发效率提升约 40-50%，核心架构决策和技术选型由人把关
-- 深入研究过主流 AI Coding Agent 源码架构，通读 Claude Code 核心实现，理解上下文构建、记忆管理、工具调用编排、权限沙箱等设计，能结合其设计思路优化日常 Prompt、上下文组织与工具编排实践
-- 📫 联系我：直接在 GitHub 找我就行。
-
----
-
-我习惯先把功能跑通，再慢慢把体验磨顺。页面、接口、数据，能自己上手的都自己来。
+- 🎯 方向：Java / Python 双栈，聚焦 AI 应用工程化，覆盖智能体编排、RAG 知识库与全栈业务系统。
+- 🏡 主页：[github.com/2871273484](https://github.com/2871273484)　站点：[xrpositive.xyz](https://www.xrpositive.xyz/)
+- 📚 代表项目：
+  - [Positive-ai-agent](https://github.com/2871273484/Positive-ai-agent)：基于 Spring Boot 3 与 Spring AI 的多智能体平台。提供陪伴、健康、法律、编程等对话助手，以及可调用搜索、图片、PDF 等工具的 ReAct 超级智能体；包含用户体系、对话记忆与 Token 用量统计。
+  - [Positive-ai-code](https://github.com/2871273484/Positive-ai-code)：AI 零代码应用生成平台。LangChain4j 负责模型与工具调用，LangGraph4j 编排素材收集、需求润色、模式选择、代码生成与项目组装；支持 HTML、多文件、Vue 三种产物，并提供流式预览、一键部署与案例广场。
+  - [rag-knowledge-base](https://github.com/2871273484/rag-knowledge-base)：面向企业内部文档的 RAG 知识库。后端 FastAPI + LangGraph，覆盖文档解析、Celery 异步入库、混合检索、Agentic 检索、Rerank、引用校验、离线评测与 MCP 接入；前端 React，权限按 JWT 与标签隔离。
+  - [xinyoulingxi](https://github.com/2871273484/xinyoulingxi)：伙伴匹配与组队系统。支持标签检索、相似度匹配，以及公开 / 加密队伍的创建、加入与解散。
+  - [usercenter](https://github.com/2871273484/usercenter)：用户中心。提供注册登录、资料维护与管理员用户管理；登录态与用户详情缓存基于 Redis。
+- 🛠️ 工程实践：前后端分离交付，关注鉴权、缓存、异步任务、流式输出与链路可观测。
+- 📫 联系：[GitHub](https://github.com/2871273484)
 
 ### 技术栈
 
